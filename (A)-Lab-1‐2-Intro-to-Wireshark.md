@@ -30,7 +30,16 @@ The next thing to note is how to see the captured files properties, this can sho
 
 The statistics tab can also provide much more information by going to protocol hierarchy instead of capture file properties 
 
+<img width="1006" height="199" alt="{3E852729-8B83-4F81-85DE-A5F0FEC08D0D}" src="https://github.com/user-attachments/assets/b8beeb01-4c03-4471-acf5-5508b83e4ad4" />
 
+There is also the packet length section in the statistics tab which can be very useful
+
+<img width="651" height="275" alt="{44FC4B32-AC91-450B-9018-C5E00958DEEE}" src="https://github.com/user-attachments/assets/46c81186-042c-4fd3-b130-86728a09aaf2" />
+
+Thought this was important information to note 
+"The maximum packet size for Ethernet is 1500bytes.  Note that all TCP traffic has associated acknowledgement (ACK) packets which have no data, just the TCP and IP headers.  Thus their packet length is 40 and total frame (Ethernet) size of 54 ."
+
+there is a lot of useful information we can get using the statistics tab, we can get a Flow graph telling us what ports where used, we can use an I/O graph to see how long the conversation was and when peak traffic started and how many packets where coming in at that time. 
 
 
 
