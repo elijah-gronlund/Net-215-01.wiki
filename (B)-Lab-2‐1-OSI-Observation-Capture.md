@@ -6,26 +6,26 @@ In this lab I am going to be analyzing packets on Wireshark in order to better u
 
 ## Pining the default gateway 
 
-- I first used the command ipconfig /all to find out my default gateway 
-- I proceeded to start a capture on Wireshark on my Ethernet and then I pinged the default gateways IP address that I was given from ipconfig
-- Then analyzed the the request packet for its Source and Destination MAC addresses 
-- Then analyzed the the response packet for its Source and Destination MAC addresses
+1. I first used the command ipconfig /all to find out my default gateway 
+2. I proceeded to start a capture on Wireshark on my Ethernet and then I pinged the default gateways IP address that I was given from ipconfig
+3. Then analyzed the the request packet for its Source and Destination MAC addresses 
+4. Then analyzed the the response packet for its Source and Destination MAC addresses
 
 ***
 
 ## Ping outside LAN IP addresses
 
-- I reopened Wireshark and start a new capture on Ethernet 
-- Open CMD and ping the Ip address 34.174.229.22
-- After this ping stop the Wireshark capture and inspect the packet
-- Then analyze the request and response packet. 
+1. I reopened Wireshark and start a new capture on Ethernet 
+2. Open CMD and ping the Ip address 34.174.229.22
+3. After this ping stop the Wireshark capture and inspect the packet
+4. Then analyze the request and response packet. 
 
 ***
 
-- After this I was instructed to Ping my neighbors IP address 
-- I opened a Wireshark capture and ran it on the Ethernet
-- I then proceeded to Ping my neighbors IP address 
-- Then analyze any packets that I received from it 
+5. After this I was instructed to Ping my neighbors IP address 
+6. I opened a Wireshark capture and ran it on the Ethernet
+7. I then proceeded to Ping my neighbors IP address 
+8. Then analyze any packets that I received from it 
 
 *** 
 
