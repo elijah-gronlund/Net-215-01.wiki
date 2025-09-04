@@ -33,8 +33,8 @@ In this lab I am going to be analyzing packets on Wireshark in order to better u
 
 ***
 
-- In the bottom left of the Wireshark capture it shows information about the packet 
-* Frame n: This provides general info on the packet
-* Ethernet: This contains the decode of the bits in the Ethernet Header (Layer 2)
-* Internet Protocol Version 4: Contains the decode of the IP v4 Header (Layer 3)
-* Internet Control Message Protocol: Contains the decode of the ICMP Header 
+1. In the bottom left of the Wireshark capture it shows information about the packet 
+    * Frame n: This provides general info on the packet
+    * Ethernet: This contains the decode of the bits in the Ethernet Header (Layer 2)
+    * Internet Protocol Version 4: Contains the decode of the IP v4 Header (Layer 3)
+    * Internet Control Message Protocol: Contains the decode of the ICMP Header 
