@@ -4,9 +4,37 @@ In this lab I am going to be analyzing packets on Wireshark in order to better u
 
 *** 
 
-## Observe a simple capture - pining the default gateway 
+## Pining the default gateway 
 
 - I first used the command ipconfig /all to find out my default gateway 
 - I proceeded to start a capture on Wireshark on my Ethernet and then I pinged the default gateways IP address that I was given from ipconfig
 - Then analyzed the the request packet for its Source and Destination MAC addresses 
 - Then analyzed the the response packet for its Source and Destination MAC addresses
+
+***
+
+## Ping outside LAN IP addresses
+
+- I reopened Wireshark and start a new capture on Ethernet 
+- Open CMD and ping the Ip address 34.174.229.22
+- After this ping stop the Wireshark capture and inspect the packet
+- Then analyze the request and response packet. 
+
+***
+
+- After this I was instructed to Ping my neighbors IP address 
+- I opened a Wireshark capture and ran it on the Ethernet
+- I then proceeded to Ping my neighbors IP address 
+- Then analyze any packets that I received from it 
+
+*** 
+
+## Review the packet headers and relate to the OSI reference model
+
+***
+
+- In the bottom left of the Wireshark capture it shows information about the packet 
+* Frame n: This provides general info on the packet
+* Ethernet: This contains the decode of the bits in the Ethernet Header (Layer 2)
+* Internet Protocol Version 4: Contains the decode of the IP v4 Header (Layer 3)
+* Internet Control Message Protocol: Contains the decode of the ICMP Header 
