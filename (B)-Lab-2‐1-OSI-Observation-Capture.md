@@ -38,3 +38,9 @@ In this lab I am going to be analyzing packets on Wireshark in order to better u
     * Ethernet: This contains the decode of the bits in the Ethernet Header (Layer 2)
     * Internet Protocol Version 4: Contains the decode of the IP v4 Header (Layer 3)
     * Internet Control Message Protocol: Contains the decode of the ICMP Header 
+2. When identifying the field in Ethernet header that can indicate the next layers Header look at the Type 
+
+<img width="206" height="113" alt="{C21D32CD-640A-49F9-BE33-634AB2E7B67F}" src="https://github.com/user-attachments/assets/9d8f7e9a-7c3d-4a7c-b75d-a0242c906d8a" />
+
+3. When identifying the field in the IPv4 header that indicates the next layers header type look at the Protocol 
+
