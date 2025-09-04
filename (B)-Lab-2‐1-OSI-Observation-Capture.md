@@ -44,3 +44,6 @@ In this lab I am going to be analyzing packets on Wireshark in order to better u
 
 3. When identifying the field in the IPv4 header that indicates the next layers header type look at the Protocol 
 
+<img width="423" height="227" alt="{94473CD8-FE11-4A88-8773-7D85C3AC7ADD}" src="https://github.com/user-attachments/assets/ce2f5ca3-5060-4881-96ce-ded5c870a727" />
+
+
