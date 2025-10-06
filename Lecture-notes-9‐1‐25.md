@@ -1,6 +1,6 @@
-Notes for the lecture in class reviewing week 2 materials 
+## Notes for the lecture in class reviewing week 2 materials 
 
-Data link can handle 1500 byte packets 
+> - Data link can handle 1500 byte packets 
 Headers are there to provide just enough information for each layer to do there jobs (not that much) 
 
 Browser will have data put into it, then the App section of TCP will chunk out this data and pass it down to the next layer (TCP/UDP) after that its passed down to IP, IP then does the framing using the Data link layer of the OSI model then it will be able to go to any physical layer/ application 
