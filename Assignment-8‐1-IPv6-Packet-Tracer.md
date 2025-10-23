@@ -17,5 +17,9 @@
 -  `ipv6 address FE80::1 link-local` and the command `no shut`
 - We can do the same Ipv6 address because Link local addresses only matter locally
 - Now all of them can communicate via the local network 
+
+<img width="620" height="190" alt="{CBF6E5F9-2E77-4223-8847-6FF0E6E7BD38}" src="https://github.com/user-attachments/assets/525d39f3-d000-4be6-b714-11921c0d1949" />
+
 ***
 
+<img width="449" height="153" alt="{A03E2940-09CC-4CBF-B845-B31B08436379}" src="https://github.com/user-attachments/assets/1af5db9a-a433-47cf-8793-75879383933f" />
