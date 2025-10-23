@@ -81,5 +81,40 @@ TCP provides
 - The Second packet in the handshake is a SYN/ACK 
 > - The ACK flag acknowledges the session start from the client to server 
 > - It then send its own SYN to start the session from the server to client 
-- The third packet in
- 
+- The third packet in the handshake is the acknowledgment ACK 
+> - this is from the client to the server that the server to client session is set up 
+
+<img width="586" height="261" alt="{114022F6-91E2-4D4C-9B30-5E8A96892888}" src="https://github.com/user-attachments/assets/e69577c1-234b-4303-abf7-d10dc9f02f80" />
+
+<img width="470" height="281" alt="{701F9434-B48B-4F7B-8D48-A77DC0E5CF38}" src="https://github.com/user-attachments/assets/b3fa874d-70b4-4d54-8ac3-b8a27205065b" />
+
+***
+
+### Connection Termination 
+
+- An open connection is a security risk if it does not terminate 
+- a FIN flag is used to close a connection, a FIN and ACK are sent in both directions to guarantee that all data has arrived before termination
+
+***
+
+### TCP sequence numbers 
+
+- TCP requires each end to generate a 32 bit sequence number that becomes the initial sequence in that direction. 
+- The reason Random SEQ #'s is for security to prevent people from guessing the key
+
+- SYN and initial sequence # Client to server 
+
+<img width="790" height="334" alt="{A2B5541D-D5DE-4D4D-AA59-A0BC6EE37562}" src="https://github.com/user-attachments/assets/4af51b88-b6d9-44b4-a042-6850c9c7cb46" />
+
+- SYN/ACK and sequence # server to client 
+
+<img width="858" height="341" alt="{12C782F5-DF15-4498-9BE6-F818A41911ED}" src="https://github.com/user-attachments/assets/cd33fed8-0536-40ce-aaa0-7d787ebd0485" />
+
+***
+
+### TCP SEQ Numbers 
+
+- SEQ and ACK Example 
+
+<img width="780" height="400" alt="{75F77F3B-625E-478B-887A-6C246FFCEC55}" src="https://github.com/user-attachments/assets/91751d82-2f75-4807-b8cb-f25549196f2d" />
+
