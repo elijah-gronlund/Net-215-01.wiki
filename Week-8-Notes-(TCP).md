@@ -118,3 +118,26 @@ TCP provides
 
 <img width="780" height="400" alt="{75F77F3B-625E-478B-887A-6C246FFCEC55}" src="https://github.com/user-attachments/assets/91751d82-2f75-4807-b8cb-f25549196f2d" />
 
+- A random sequence number is selected, for each direction of the communication
+- The number will then increase from the starting number by the # total of bytes in the session so far This allows the packet to be placed in order 
+
+<img width="271" height="158" alt="{5FE98264-CCF5-4BEC-A995-567E0653F683}" src="https://github.com/user-attachments/assets/a363f6e4-f705-47f0-ae1c-9fc6fa9536ce" />
+
+
+***
+
+### Acknowledgment numbers 
+
+- Acknowledgement # indicate what has been received so far (the initial sequence plus all the bytes)
+- Acknowledgment don't have to be sent for every packet received. 
+
+<img width="803" height="199" alt="{4D86D6B3-BF65-4F75-9A05-0B9FAD5EFC69}" src="https://github.com/user-attachments/assets/ca3e5dbc-fe95-40d4-925e-adb75f5228d9" />
+
+***
+
+- SEQ and ACK can also indicate dropped or missing packets, if a system doesn't receive a proper ACK it can re send 
+
+***
+
+### done with part one 
+
