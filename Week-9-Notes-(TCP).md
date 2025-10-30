@@ -138,6 +138,12 @@ TCP provides
 - SEQ and ACK can also indicate dropped or missing packets, if a system doesn't receive a proper ACK it can re send 
 
 ***
+### TCP features 
 
-### done with part one 
+- Connection orientation, applications request a connection to a destination 
+- Point to Point communication 
+> - Every TCP connection has exactly 2 endpoints 
+- Data sent across TCP will be delivered completely and in order
+- full duplex communication allows data to flow in either direction at the same time
+-
 
